@@ -29,11 +29,17 @@ The Recent folder cleaner is designed to be safe:
 
 ## Usage
 
+### Quick Start
 1. Download the files
 2. Double-click `Run-Cleaner.bat`
 3. Approve the UAC prompt (required for System Temp)
 4. View the cleaning progress and stats
 5. Press any key to close
+
+### Desktop Shortcut
+To create a desktop shortcut for easy access:
+- Double-click `Create-Shortcut.bat`
+- An "Auto-Cleaner" shortcut will appear on your desktop
 
 ## Example Output
 
@@ -69,6 +75,7 @@ The Recent folder cleaner is designed to be safe:
 
 - `cleaner.ps1` - Main PowerShell cleaning script
 - `Run-Cleaner.bat` - Launcher with automatic UAC elevation
+- `Create-Shortcut.bat` - Creates a desktop shortcut
 
 ## License
 
